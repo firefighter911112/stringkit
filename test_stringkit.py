@@ -12,3 +12,7 @@ def test_is_palindrome():
 
 def test_word_count():
     assert word_count("hallo welt") == 2
+
+
+def test_word_count_empty_string():
+    assert word_count("") == 0
